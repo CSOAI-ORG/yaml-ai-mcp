@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "yaml-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "AI-powered yaml ai MCP server for agents. Supports validate yaml, convert yaml json, lint yaml. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py"]
 
 [project.scripts]
-yaml-ai-mcp = "server:main"
-yaml_ai_mcp = "server:main"
+yaml-ai-mcp = "yaml_ai_mcp.server:main"
+yaml_ai_mcp = "yaml_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["yaml_ai_mcp"]
